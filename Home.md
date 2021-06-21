@@ -5,64 +5,64 @@ Here you can find all how each enchantment works.
 ***
 
 ### Fishing rod enchantments:
-- Fishing Fanatic
+- [Fishing Fanatic](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Fishing-Fanatic)
 
 *** 
 
 ### Sword enchantments:
-- Enchantment Against Humanity
-- Vengeance of Pufferfish
-- Leech
+- [Enchantment Against Humanity](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Enchantment-Against-Humanity)
+- [Vengeance of Pufferfish](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Vengeance-of-Pufferfish)
+- [Leech](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Leech)
 
 ***
 
 ### Armor enchantments:
-- Dodge
-- Enlightenment
-- Phoenix Dive
-- Magic Protection
-- Sixth Sense
-- Mithridatism
+- [Dodge](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Dodge)
+- [Enlightenment](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Enlightenment)
+- [Phoenix Dive](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Phoenix-Dive)
+- [Magic Protection](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Magic-Protection)
+- [Sixth Sense](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Sixth-Sense)
+- [Mithridatism](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Mithridatism)
 
 ***
 
 ### Shield enchantments:
-- Vitality
-- Immortality
+- [Vitality](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Vitality)
+- [Immortality](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Immortality)
 - [Absorber](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Absorber)
 
 ***
 
 ### Tool enchantments:
-- Smelter
-- Gotta Mine Fast
-- Telekinesis
-- Harvester
+- [Smelter](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Smelter)
+- [Gotta Mine Fast](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Gotta-Mine-Fast)
+- [Telekinesis](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Telekinesis)
+- [Harvester](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Harvester)
 
 ***
 
 ### Horse armor enchantments:
-- Swiftness
-- Horse Protection
-- Frost Rider
+- [Swiftness](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Swiftness)
+- [Horse Protection](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Horse-Protection)
+- [Frost Rider](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Frost-Rider)
 
 ***
 
 ### Bow enchantments:
-- Hunter
+- [Hunter](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Hunter)
 
 ***
 
 ### Trident enchantments:
-- Favor of Elder Guardian
+- [Favor of Elder Guardian](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Favor-of-Elder-Guardian)
 
 ***
 
 ### Curses:
-- Curse of Slowness
-- Curse of Fatigue
-- Curse of Incompatibility
-- Curse of Vampirism
-- Curse of Corrosion
+- [Curse of Slowness](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Curse-of-Slowness)
+- [Curse of Fatigue](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Curse-of-Fatigue)
+- [Curse of Incompatibility](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Curse-of-Incompatibility)
+- [Curse of Vampirism](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Curse-of-Vampirism)
+- [Curse of Corrosion](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Curse-of-Corrosion)
 
 ***
