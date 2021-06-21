@@ -29,7 +29,7 @@ Here you can find all how each enchantment works.
 ### Shield enchantments:
 - Vitality
 - Immortality
-- Absorber
+- [Absorber](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Absorber)
 
 ***
 
