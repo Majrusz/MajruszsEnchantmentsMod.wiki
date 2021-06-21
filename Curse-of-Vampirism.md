@@ -2,7 +2,7 @@
 
 > It applies weakness, slowness, and hunger effects whenever an entity is outside during the day. Duration is equal to **30** seconds per armor piece with this enchantment.\
 >\
-> Also enhances the Leech enchantment. Leech steals extra effect or half a heart per armor piece with this enchantment.
+> Also enhances the [Leech](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Leech) enchantment. Leech steals extra effect or half a heart per armor piece with this enchantment.
 
 # Information
 
