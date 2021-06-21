@@ -1,6 +1,6 @@
 # Welcome to the Wonderful Enchantments Mod wiki!
 
-Here you can find all how each enchantment works.
+Here you can find how each enchantment works.
 
 ***
 
