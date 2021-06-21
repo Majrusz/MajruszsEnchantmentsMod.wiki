@@ -30,6 +30,7 @@ Here you can find how each enchantment works.
 - [Vitality](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Vitality)
 - [Immortality](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Immortality)
 - [Absorber](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Absorber)
+- [Fuse Cutter](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Fuse-Cutter)
 
 ***
 
