@@ -1,6 +1,6 @@
 # Fuse Cutter enchantment
 
-> Cancels all explosions in a **6x6x6** cuboid whenever the player is using a shield.
+> Cancels all explosions in a **6x6x6** cuboid whenever the player is blocking with a shield.
 
 # Information
 
