@@ -1,6 +1,6 @@
 # Absorber enchantment
 
-> Absorbs all negative effects at the expense of durability. It will not absorb the Bleeding effect from Majrusz's Progressive Difficulty mod.\
+> Absorbs all negative effects at the expense of durability. It will not absorb **the Bleeding** and **the Infested** effects from Majrusz's Progressive Difficulty mod.\
 > \
 > Durability cost formula: **effect level** * floor( **effect duration**/60 ) + 1
 
