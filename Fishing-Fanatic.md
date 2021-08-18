@@ -1,6 +1,6 @@
 # Fishing Fanatic enchantment
 
-> It can be obtained only as a treasure (fished, from the chest, etc.) or when the player is fishing. It gives a **33%** chance to catch an extra item with each enchantment level calculated separately. Each extra item gives **1-3** experience points and damages the fishing rod by **1** point. Extra items are taken from the default Minecraft fishing loot table and are affected by Luck (Luck of the Sea, Luck potion effect, etc.). Damage dealt by the fishing rod is increased by **1.0** for each enchantment level.
+> It can be obtained only as a treasure (fished, from the chest, etc.) or when the player is fishing. It gives a **33%** chance to catch an extra item with each enchantment level calculated separately. Each extra item gives **1-3** experience points and damages the fishing rod by **1** point. Extra items are taken from the default Minecraft fishing loot table and are affected by Luck (Luck of the Sea, Luck potion effect, etc.). However, if the player has 7th or 8th enchantment level then all extra items have a 5% chance to be taken from the different special loot table. Damage dealt by the fishing rod is increased by **1.0** for each enchantment level.
 
 # Information
 
@@ -52,6 +52,27 @@ It is a **Treasure** enchantment.
 - 6 items (~1.7%)
 - 7 items (~0.1%)
 
+**Fishing Fanatic 7** _(average 233% more items)_
+- 1 item (~5.8%)
+- 2 items (~20.5%)
+- 3 items (~30.7%)
+- 4 items (~25.6%)
+- 5 items (~12.8%)
+- 6 items (~3.8%)
+- 7 items (~0.6%)
+- 8 items (~0.05%)
+
+**True Fishing Fanatic** _(average 266% more items)_
+- 1 item (~3.9%)
+- 2 items (~15.6%)
+- 3 items (~27.3%)
+- 4 items (~27.3%)
+- 5 items (~17.1%)
+- 6 items (~6.8%)
+- 7 items (~1.7%)
+- 8 items (~0.24%)
+- 9 items (~0.02%)
+
 # The chance to increase the level of Fishing Fanatic when the player is fishing:
 
 **None** -> **Fishing Fanatic 1** _(6% or 12% when it is raining)_
@@ -64,4 +85,28 @@ It is a **Treasure** enchantment.
 
 **Fishing Fanatic 4** -> **Fishing Fanatic 5** _(2% or 4% when it is raining)_
 
-**Fishing Fanatic 5** -> **True Fishing Fanatic** _(1% or 2% when it is raining)_
+**Fishing Fanatic 5** -> **Fishing Fanatic 6** _(1% or 2% when it is raining)_
+
+**Fishing Fanatic 6** -> **Fishing Fanatic 7** _(0.4% or 0.8% when it is raining)_
+
+**Fishing Fanatic 7** -> **True Fishing Fanatic** _(0.2% or 0.4% when it is raining)_
+
+# Special Loot Table (5% chance for each item on Fishing Fanatic 7 and 8)
+
+**40%** - Emerald
+
+**20%** - Diamond
+
+**10%** - Random fishing treasure
+
+**10%** - Randomly enchanted Shield
+
+**10%** - Randomly enchanted Leather Horse Armor
+
+**5%** - Randomly enchanted Iron Horse Armor
+
+**3%** - Randomly enchanted Golden Horse Armor
+
+**1%** - Randomly enchanted Diamond Horse Armor
+
+**1%** - Randomly enchanted Fishing Rod (with 50%-100% durability)
