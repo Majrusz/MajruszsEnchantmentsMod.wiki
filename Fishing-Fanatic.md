@@ -5,7 +5,7 @@
 # Information
 
 Rarity: **Uncommon**\
-Maximum level: **6**\
+Maximum level: **8**\
 Enchantment type: **Fishing Rod**\
 Incompatible with: **None**\
 Register name: **wonderful_enchantments:fishing_fanatic**\
