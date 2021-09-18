@@ -1,6 +1,6 @@
 # Sixth Sense enchantment
 
-> Highlights nearby mobs in **30x30x30** cuboid for **5** seconds after standing still for **3.5** seconds and then every **0.5** seconds.
+> Highlights nearby mobs in a sphere with a radius equal to **15** blocks for **5** seconds after standing still for **3.5** seconds and then every **0.5** seconds.
 
 # Information
 
