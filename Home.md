@@ -16,6 +16,11 @@ Here you can find how each enchantment works.
 
 ***
 
+### Melee enchantments:
+- [Death Wish](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Death-Wish)
+
+***
+
 ### Armor enchantments:
 - [Dodge](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Dodge)
 - [Enlightenment](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Enlightenment)
@@ -31,6 +36,7 @@ Here you can find how each enchantment works.
 - [Immortality](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Immortality)
 - [Absorber](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Absorber)
 - [Fuse Cutter](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Fuse-Cutter)
+- [Guardian Angel](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Guardian-Angel)
 
 ***
 
