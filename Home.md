@@ -73,3 +73,7 @@ Here you can find how each enchantment works.
 - [Curse of Corrosion](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Curse-of-Corrosion)
 
 ***
+
+### [Other features](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Other-features)
+
+***
