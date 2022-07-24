@@ -9,3 +9,8 @@ Maximum level: **1**\
 Enchantment type: **Sword**\
 Incompatible with: **None**\
 Register name: **majruszsenchantments:leech**
+
+
+# Required levels
+
+`20-40` **Leech** 
