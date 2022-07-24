@@ -11,3 +11,7 @@ Maximum level: **3**\
 Enchantment type: **Boots**\
 Incompatible with: **Frost Walker**\
 Register name: **wonderful_enchantments:phoenix_dive**
+
+# Major changes
+
+It was removed in 1.7.0 release.
