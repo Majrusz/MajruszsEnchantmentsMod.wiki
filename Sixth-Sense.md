@@ -9,3 +9,7 @@ Maximum level: **1**\
 Enchantment type: **Helmet**\
 Incompatible with: **None**\
 Register name: **wonderful_enchantments:sixth_sense**
+
+# Major changes
+
+It was removed in 1.7.0 release.
