@@ -11,3 +11,7 @@ Maximum level: **1**\
 Enchantment type: **Shield**\
 Incompatible with: **None**\
 Register name: **wonderful_enchantments:absorber**
+
+# Major changes
+
+It was removed in 1.7.0 release.
