@@ -9,3 +9,7 @@ Maximum level: **1**\
 Enchantment type: **Shield**\
 Incompatible with: **None**\
 Register name: **wonderful_enchantments:guardian_angel**
+
+# Major changes
+
+It was removed in 1.7.0 release.
