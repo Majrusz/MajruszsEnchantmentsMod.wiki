@@ -9,3 +9,7 @@ Maximum level: **2**\
 Enchantment type: **Sword**\
 Incompatible with: **None**\
 Register name: **wonderful_enchantments:pufferfish_vengeance**
+
+# Major changes
+
+It was removed in 1.7.0 release.
