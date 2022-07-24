@@ -8,4 +8,8 @@ Rarity: **Uncommon**\
 Maximum level: **1**\
 Enchantment type: **Tools, Sword, Trident, Bow, Crossbow**\
 Incompatible with: **None**\
-Register name: **wonderful_enchantments:telekinesis**
+Register name: **majruszsenchantments:telekinesis**
+
+# Required levels
+
+`15-45` **Telekinesis**
