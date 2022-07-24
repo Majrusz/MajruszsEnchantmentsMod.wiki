@@ -10,7 +10,7 @@ Here you can find detailed descriptions of every enchantment.
 *** 
 
 ### Sword enchantments:
-- [Misanthropy](https://github.com/Majrusz/MajruszsEnchantmentsMod/wiki/Enchantment-Against-Humanity)
+- [Misanthropy](https://github.com/Majrusz/MajruszsEnchantmentsMod/wiki/Misanthropy)
 - [Vengeance of Pufferfish](https://github.com/Majrusz/MajruszsEnchantmentsMod/wiki/Vengeance-of-Pufferfish) _(removed in 1.7.0)_
 - [Leech](https://github.com/Majrusz/MajruszsEnchantmentsMod/wiki/Leech)
 
