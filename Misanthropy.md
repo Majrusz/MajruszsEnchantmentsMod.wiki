@@ -12,10 +12,11 @@ Register name: **majruszsenchantments:misanthropy**
 
 # Required levels
 
-**Misanthropy I** `5-25`
-**Misanthropy I** `5-25`
-**Misanthropy I** `5-25`
-**Misanthropy I** `5-25`
+`5-25` **Misanthropy I** \
+`13-33` **Misanthropy II** \
+`21-41` **Misanthropy III** \
+`29-49` **Misanthropy IV** \
+`37-57` **Misanthropy V**
 
 # Major changes
 
