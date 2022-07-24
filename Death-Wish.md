@@ -9,3 +9,7 @@ Maximum level: **1**\
 Enchantment type: **Melee weapon** _(Sword, Axe and Trident)_\
 Incompatible with: **None**\
 Register name: **majruszsenchantments:death_wish**
+
+# Required levels
+
+`12-50` **Death Wish**
