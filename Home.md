@@ -50,7 +50,7 @@ Here you can find detailed descriptions of every enchantment.
 
 ### Horse armor enchantments:
 - [Swiftness](https://github.com/Majrusz/MajruszsEnchantmentsMod/wiki/Swiftness)
-- [Armored Caravan](https://github.com/Majrusz/MajruszsEnchantmentsMod/wiki/Horse-Protection)
+- [Armored Caravan](https://github.com/Majrusz/MajruszsEnchantmentsMod/wiki/Armored-Caravan)
 - [Frost Rider](https://github.com/Majrusz/MajruszsEnchantmentsMod/wiki/Frost-Rider)
 
 ***
