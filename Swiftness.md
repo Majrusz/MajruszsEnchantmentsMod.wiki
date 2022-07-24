@@ -8,4 +8,11 @@ Rarity: **Rare**\
 Maximum level: **4**\
 Enchantment type: **Horse Armor**\
 Incompatible with: **None**\
-Register name: **wonderful_enchantments:swiftness**
+Register name: **majruszsenchantments:swiftness**
+
+# Required levels
+
+`6-21` **Swiftness I** \
+`12-27` **Swiftness II** \
+`18-33` **Swiftness III** \
+`24-39` **Swiftness IV**
