@@ -8,4 +8,4 @@ Rarity: **Rare**\
 Maximum level: **1**\
 Enchantment type: **Melee weapon** _(Sword, Axe and Trident)_\
 Incompatible with: **None**\
-Register name: **wonderful_enchantments:death_wish**
+Register name: **majruszsenchantments:death_wish**
