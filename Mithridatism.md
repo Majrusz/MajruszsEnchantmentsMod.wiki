@@ -12,3 +12,7 @@ Register name: **wonderful_enchantments:mithridatism**\
 \
 Idea by [crafting-Aaron](https://github.com/crafting-Aaron).
 
+# Major changes
+
+It was removed in 1.7.0 release.
+
