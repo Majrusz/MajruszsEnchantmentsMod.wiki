@@ -10,4 +10,4 @@ Rarity: **Rare**\
 Maximum level: **2**\
 Enchantment type: **Armor**\
 Incompatible with: **None**\
-Register name: **wonderful_enchantments:enlightenment**
+Register name: **majruszsenchantments:enlightenment**
