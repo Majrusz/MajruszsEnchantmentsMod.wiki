@@ -1,6 +1,6 @@
 # Leech
 
-> It gives **10%** chance to steal random positive effect, **1.0** health point _(half heart)_ and **1.0** hunger point from the target, and all of these three types can happen at the same time. The steal has **10%** higher chance per each [Curse of Vampirism](https://github.com/Majrusz/MajruszsEnchantmentsMod/wiki/Curse-of-Vampirism) on the player's armor.
+> It gives **10%** chance to steal random positive effect, **1** health point _(half heart)_ and **1** hunger point from the target, and all of these three types can happen at the same time. The steal has **10%** higher chance per each [Curse of Vampirism](https://github.com/Majrusz/MajruszsEnchantmentsMod/wiki/Curse-of-Vampirism) on the player's armor.
 
 # Information
 
