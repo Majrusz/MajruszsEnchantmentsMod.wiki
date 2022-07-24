@@ -9,3 +9,7 @@ Maximum level: **1**\
 Enchantment type: **Trident**\
 Incompatible with: **None**\
 Register name: **wonderful_enchantments:elder_guardian_favor**
+
+# Major changes
+
+It was removed in 1.7.0 release.
