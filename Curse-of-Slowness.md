@@ -11,3 +11,7 @@ Incompatible with: **None**\
 Register name: **wonderful_enchantments:slowness_curse**\
 \
 It is a **Treasure** enchantment.
+
+# Major changes
+
+It was removed in 1.7.0 release.
