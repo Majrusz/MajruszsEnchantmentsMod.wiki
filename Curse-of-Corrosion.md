@@ -8,8 +8,12 @@ Rarity: **Rare**\
 Maximum level: **1**\
 Enchantment type: **Armor**\
 Incompatible with: **None**\
-Register name: **wonderful_enchantments:corrosion_curse**\
+Register name: **majruszsenchantments:corrosion_curse**\
 \
 It is a **Treasure** enchantment.\
 \
 Idea by [0골덕0](https://www.curseforge.com/members/kw2341).
+
+# Required levels
+
+`10-50` **Curse of Corrosion**
