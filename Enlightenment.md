@@ -11,3 +11,8 @@ Maximum level: **2**\
 Enchantment type: **Armor**\
 Incompatible with: **None**\
 Register name: **majruszsenchantments:enlightenment**
+
+# Required levels
+
+`18-38` **Enlightenment I** \
+`30-50` **Enlightenment II**
