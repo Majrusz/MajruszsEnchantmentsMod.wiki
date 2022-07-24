@@ -8,6 +8,11 @@ Rarity: **Rare**\
 Maximum level: **2**\
 Enchantment type: **Horse Armor**\
 Incompatible with: **None**\
-Register name: **wonderful_enchantments:horse_frost_walker**\
+Register name: **majruszsenchantments:horse_frost_walker**\
 \
 It is a **Treasure** enchantment.
+
+# Required levels
+
+`10-25` **Frost Rider I** \
+`20-35` **Frost Rider II**
