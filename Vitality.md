@@ -12,6 +12,6 @@ Register name: **majruszsenchantments:vitality**
 
 # Required levels
 
-`13-23` **Vitality I** \
-`21-31` **Vitality II** \
-`29-39` **Vitality III**
+`3-23` **Vitality I** \
+`11-31` **Vitality II** \
+`19-39` **Vitality III**
