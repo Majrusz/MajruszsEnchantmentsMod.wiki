@@ -1,8 +1,8 @@
 # Hunter enchantment
 
-> It increases the amount of loot from enemies on kill like [Looting](https://minecraft.fandom.com/wiki/Looting) on swords does. Also increases the damage the further the enemy is, however, if an enemy is closer than **9** blocks then the player will have a damage penalty of up to **-50%**.\
+> It increases the amount of loot from enemies on kill like [Looting](https://minecraft.fandom.com/wiki/Looting) on swords does. Also increases the damage by **+1%/+2%/+3%** per each block to the target, but gives **-10%/-20%/-30%** to all ranged attacks.\
 > \
-> Damage multiplier formula: 1.0 + **distance**^2 * 0.0001 * **enchantment level**
+> Damage multiplier formula: 1.0 + ( **distance_in_blocks** * 0.01 - 0.1 ) * **level**
 
 # Information
 
@@ -10,4 +10,10 @@ Rarity: **Rare**\
 Maximum level: **3**\
 Enchantment type: **Bow & Crossbow**\
 Incompatible with: **None**\
-Register name: **wonderful_enchantments:hunter**
+Register name: **majruszsenchantments:hunter**
+
+# Required levels
+
+`15-41` **Hunter I** \
+`24-50` **Hunter II** \
+`33-59` **Hunter III**
