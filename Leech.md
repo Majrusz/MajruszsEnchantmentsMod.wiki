@@ -1,6 +1,6 @@
 # Leech
 
-> It gives **25%** for stealing positive effect or **1.0** health point _(half heart)_ from the target. Stealing positive effects has a higher priority than stealing health. This enchantment can be boosted for each [Curse of Vampirism](https://github.com/Majrusz/WonderfulEnchantmentsMod/wiki/Curse-of-Vampirism) on the player's armor and steal one extra effect/health point from the target.
+> It gives **10%** chance to steal random positive effect, **1.0** health point _(half heart)_ and **1.0** hunger point from the target, and all of these three types can happen at the same time. The steal has **10%** higher chance per each [Curse of Vampirism](https://github.com/Majrusz/MajruszsEnchantmentsMod/wiki/Curse-of-Vampirism) on the player's armor.
 
 # Information
 
@@ -8,4 +8,4 @@ Rarity: **Uncommon**\
 Maximum level: **1**\
 Enchantment type: **Sword**\
 Incompatible with: **None**\
-Register name: **wonderful_enchantments:leech**
+Register name: **majruszsenchantments:leech**
