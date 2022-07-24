@@ -8,4 +8,8 @@ Rarity: **Uncommon**\
 Maximum level: **5**\
 Enchantment type: **Sword**\
 Incompatible with: **Sharpness, Bane of Arthropods, Smite**\
-Register name: **wonderful_enchantments:human_slayer**
+Register name: **majruszsenchantments:misanthropy**
+
+# Major changes
+
+It was renamed from **Enchantment Against Humanity** in 1.7.0 release.
