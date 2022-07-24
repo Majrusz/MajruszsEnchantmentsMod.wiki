@@ -1,4 +1,4 @@
-# Enchantment Against Humanity
+# Misanthropy
 
 > Increases damage by **2.5** per enchantment level when dealing damage to villagers, pillagers, witches, or other players.
 
