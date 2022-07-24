@@ -10,6 +10,13 @@ Enchantment type: **Sword**\
 Incompatible with: **Sharpness, Bane of Arthropods, Smite**\
 Register name: **majruszsenchantments:misanthropy**
 
+# Required levels
+
+**Misanthropy I** `5-25`
+**Misanthropy I** `5-25`
+**Misanthropy I** `5-25`
+**Misanthropy I** `5-25`
+
 # Major changes
 
 It was renamed from **Enchantment Against Humanity** in 1.7.0 release.
