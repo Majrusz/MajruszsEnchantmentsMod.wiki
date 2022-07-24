@@ -9,3 +9,8 @@ Maximum level: **2**\
 Enchantment type: **Leggings**\
 Incompatible with: **None**\
 Register name: **majruszsenchantments:dodge**
+
+# Required levels
+
+`14-34` **Dodge I** \
+`28-48` **Dodge II**
