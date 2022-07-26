@@ -45,6 +45,7 @@ Here you can find detailed descriptions of every enchantment.
 - [Gotta Mine Fast](https://github.com/Majrusz/MajruszsEnchantmentsMod/wiki/Gotta-Mine-Fast) _(removed in 1.7.0)_
 - [Telekinesis](https://github.com/Majrusz/MajruszsEnchantmentsMod/wiki/Telekinesis)
 - [Harvester](https://github.com/Majrusz/MajruszsEnchantmentsMod/wiki/Harvester)
+- [Gold-Fuelled](https://github.com/Majrusz/MajruszsEnchantmentsMod/wiki/Gold-Fuelled)
 
 ***
 
@@ -71,6 +72,7 @@ Here you can find detailed descriptions of every enchantment.
 - [Curse of Incompatibility](https://github.com/Majrusz/MajruszsEnchantmentsMod/wiki/Curse-of-Incompatibility)
 - [Curse of Vampirism](https://github.com/Majrusz/MajruszsEnchantmentsMod/wiki/Curse-of-Vampirism)
 - [Curse of Corrosion](https://github.com/Majrusz/MajruszsEnchantmentsMod/wiki/Curse-of-Corrosion)
+- [Curse of Breaking](https://github.com/Majrusz/MajruszsEnchantmentsMod/wiki/Curse-of-Breaking)
 
 ***
 
