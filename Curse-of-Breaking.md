@@ -6,7 +6,7 @@
 
 Rarity: **Rare**\
 Maximum level: **3**\
-Enchantment type: **Armor**\
+Enchantment type: **Breakeable items**\
 Incompatible with: **None**\
 Register name: **majruszsenchantments:breaking_curse**\
 \
