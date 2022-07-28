@@ -1,4 +1,4 @@
-# Welcome to the Wonderful Enchantments Mod wiki!
+# Welcome to the Majrusz's Enchantments Mod wiki!
 
 Here you can find detailed descriptions of every enchantment.
 
