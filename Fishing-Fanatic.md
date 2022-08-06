@@ -13,29 +13,29 @@ Register name: **majruszsenchantments:fishing_fanatic**\
 It is a **Treasure** enchantment.
 
 # Amount of items:
-**Fishing Fanatic 1** _(average 33% more items)_
+**Fishing Fanatic I** _(average 33% more items)_
 - 1 item (66.6%)
 - 2 items (33.3%)
 
-**Fishing Fanatic 2** _(average 67% more items)_
+**Fishing Fanatic II** _(average 67% more items)_
 - 1 item (~44.4%)
 - 2 items (~44.4%)
 - 3 items (~11.1%)
 
-**Fishing Fanatic 3** _(average 100% more items)_
+**Fishing Fanatic III** _(average 100% more items)_
 - 1 item (~29.6%)
 - 2 items (~44.4%)
 - 3 items (~22.2%)
 - 4 items (~3.7%)
 
-**Fishing Fanatic 4** _(average 133% more items)_
+**Fishing Fanatic IV** _(average 133% more items)_
 - 1 item (~19.7%)
 - 2 items (~39.6%)
 - 3 items (~29.6%)
 - 4 items (~9.9%)
 - 5 items (~1.2%)
 
-**Fishing Fanatic 5** _(average 167% more items)_
+**Fishing Fanatic V** _(average 167% more items)_
 - 1 item (~13.2%)
 - 2 items (~33%)
 - 3 items (~33%)
@@ -43,7 +43,7 @@ It is a **Treasure** enchantment.
 - 5 items (~4.1%)
 - 6 items (~0.4%)
 
-**Fishing Fanatic 6** _(average 200% more items)_
+**Fishing Fanatic VI** _(average 200% more items)_
 - 1 item (~8.8%)
 - 2 items (~26.3%)
 - 3 items (~32.9%)
@@ -52,7 +52,7 @@ It is a **Treasure** enchantment.
 - 6 items (~1.7%)
 - 7 items (~0.1%)
 
-**Fishing Fanatic 7** _(average 233% more items)_
+**Fishing Fanatic VII** _(average 233% more items)_
 - 1 item (~5.8%)
 - 2 items (~20.5%)
 - 3 items (~30.7%)
@@ -73,25 +73,35 @@ It is a **Treasure** enchantment.
 - 8 items (~0.24%)
 - 9 items (~0.02%)
 
-# The chance to increase the level of Fishing Fanatic when the player is fishing:
+# The chance to increase the level of Fishing Fanatic for each fished item:
 
-**None** -> **Fishing Fanatic 1** _(6% or 12% when it is raining)_
+**None** -> **Fishing Fanatic I** _(6% or 12% when it is raining)_
 
-**Fishing Fanatic 1** -> **Fishing Fanatic 2** _(5% or 10% when it is raining)_
+**Fishing Fanatic I** -> **Fishing Fanatic II** _(5% or 10% when it is raining)_
 
-**Fishing Fanatic 2** -> **Fishing Fanatic 3** _(4% or 8% when it is raining)_
+**Fishing Fanatic II** -> **Fishing Fanatic III** _(4% or 8% when it is raining)_
 
-**Fishing Fanatic 3** -> **Fishing Fanatic 4** _(3% or 6% when it is raining)_
+**Fishing Fanatic III** -> **Fishing Fanatic IV** _(3% or 6% when it is raining)_
 
-**Fishing Fanatic 4** -> **Fishing Fanatic 5** _(2% or 4% when it is raining)_
+**Fishing Fanatic IV** -> **Fishing Fanatic V** _(2% or 4% when it is raining)_
 
-**Fishing Fanatic 5** -> **Fishing Fanatic 6** _(1% or 2% when it is raining)_
+**Fishing Fanatic V** -> **Fishing Fanatic VI** _(1% or 2% when it is raining)_
 
-**Fishing Fanatic 6** -> **Fishing Fanatic 7** _(0.4% or 0.8% when it is raining)_
+**Fishing Fanatic VI** -> **Fishing Fanatic VII** _(0.4% or 0.8% when it is raining)_
 
-**Fishing Fanatic 7** -> **True Fishing Fanatic** _(0.2% or 0.4% when it is raining)_
+**Fishing Fanatic VII** -> **True Fishing Fanatic** _(0.2% or 0.4% when it is raining)_
 
-# Special Loot Table (2%/4%/6% chance on 6th, 7th and 8th enchantment level respectively)
+# Special Loot chances
+
+0% - **Fishing Fanatic I-V**
+
+2% - **Fishing Fanatic VI**
+
+4% - **Fishing Fanatic VII**
+
+6% - **True Fishing Fanatic**
+
+# Special Loot drops
 
 **40%** - Emerald
 
