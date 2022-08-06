@@ -1,6 +1,6 @@
 # Fishing Fanatic enchantment
 
-> It can be obtained only as a treasure (fished, from the chest, etc.) or when the player is fishing. It gives a **33%** chance to catch an extra item with each enchantment level calculated separately. Each extra item gives **1-3** experience points and damages the fishing rod by **1** point. Extra items are taken from the default Minecraft fishing loot table and are affected by Luck (Luck of the Sea, Luck potion effect, etc.). However, if the player has at least 6th enchantment level then all extra items have a chance to be taken from the different special loot table. Damage dealt by the fishing rod is increased by **1.0** for each enchantment level.
+> It can be obtained only as a treasure (fished, from the chest, etc.) or when the player is fishing. It gives a **33%** chance to catch an extra item with each enchantment level calculated separately. Each extra item gives **1-3** experience points and damages the fishing rod by **1** extra point. Extra items are taken from the default Minecraft fishing loot table and are affected by Luck (Luck of the Sea, Luck potion effect, etc.). However, if the player has at least 6th enchantment level then all extra items have a chance to be taken from the different special loot table. Also the damage dealt by the fishing rod is increased by **1.0** for each enchantment level.
 
 # Information
 
